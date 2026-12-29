@@ -2,14 +2,17 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>عيادة ليناي لطب وتجميل الأسنان — حجز موعد</title>
 <meta name="description" content="احجز موعدك في عيادة ليناي لطب وتجميل الأسنان — ديالى / المقدادية / حي المعلمين / مجمع د. يسرى، الطابق الثاني. زراعة، تقويم، تجميل وعلاج الأسنان. العيادة مفتوحة كل أيام الأسبوع عدا الاثنين، من 4 عصرًا إلى 9 ليلًا، والحجز بأي وقت عبر واتساب السكرتير 0775 544 5025.">
 <meta name="theme-color" content="#065f33">
-<link rel="manifest" href="manifest.json">
-<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
-<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
-<link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png">
+<link rel="manifest" href="manifest.json?v=20261229c">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png?v=20261229c">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png?v=20261229c">
+<link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png?v=20261229c">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
@@ -18,7 +21,7 @@
 <meta property="og:locale" content="ar_IQ">
 <meta property="og:title" content="عيادة ليناي لطب وتجميل الأسنان">
 <meta property="og:description" content="احجز موعدك أونلاين: اختر نوع الحالة والدكتور واليوم والوقت، وأرسل الحجز عبر واتساب. ديالى / المقدادية — العيادة مفتوحة كل أيام الأسبوع عدا الاثنين، من 4 عصرًا إلى 9 ليلًا، والحجز بأي وقت عبر واتساب السكرتير.">
-<meta property="og:image" content="icons/icon-512.png">
+<meta property="og:image" content="icons/icon-512.png?v=20261229c">
 <style>
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 :root{--teal:#0a7a42;--teal2:#065f33;--sky:#0b6b3a;--gold:#c9a227;--gold2:#a9861d;--ink:#17301f;--mut:#5f7263;--bg:#f7fbf7;--card:#fff;--line:#dcebe0;--amber:#c9a227;--red:#e11d48;--rad:18px}
@@ -181,18 +184,18 @@ function waNum(s){let d=digits(s);if(d.startsWith("00"))d=d.slice(2);if(d.starts
 function toast(m){const t=$("#toast");t.textContent=m;t.classList.add("show");clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove("show"),2800)}
 
 const BUILTIN_CASES=[
- {id:"real-smile",cat:"ابتسامة/تغليف",title:"إغلاق فراغات الابتسامة",desc:"قبل وبعد: فراغات واضحة بين الأسنان الأمامية أُغلقت لابتسامة متناسقة وطبيعية. — د. نور سهيل",before:"cases/smile-before.jpg",after:"cases/smile-after.jpg"},
- {id:"real-veneer",cat:"ابتسامة/تغليف",title:"قشرة تجميلية لابتسامة متناسقة",desc:"من تحضير الأسنان إلى النتيجة النهائية: لون وشكل متناسقان مع الابتسامة الطبيعية. — د. نور سهيل",before:"cases/veneer-before.jpg",after:"cases/veneer-after.jpg"},
- {id:"real-molar",cat:"حشوات تجميلية",title:"حشوة تجميلية لرحى متسوسة",desc:"تسوس عميق بالرحى عولج ورُمم بحشوة تجميلية بلون السن وبشكل تشريحي طبيعي. — د. نور سهيل",before:"cases/molar-before.jpg",after:"cases/molar-after.jpg"},
- {id:"real-filling",cat:"حشوات تجميلية",title:"ترميم حشوات الأرحاء",desc:"قبل وبعد ترميم الأرحاء بحشوات تجميلية تناسق لون الأسنان الطبيعية. — د. نور سهيل",before:"cases/filling-before.jpg",after:"cases/filling-after.jpg"},
- {id:"real-hidden",cat:"حشوات تجميلية",title:"تسوس خفي لا يبين بالعين",desc:"ثلاث مراحل: سطح يبين سليم، ثم التسوس الخفي بعد فتحه، ثم الترميم النهائي بالحشوة التجميلية. — د. نور سهيل",img:"cases/hidden-caries.jpg"},
- {id:"real-polish1",cat:"تلميع",title:"تلميع الأسنان بعد الترميم",desc:"مرحلة التلميع النهائية بأدوات ومعاجين خاصة حتى ترجع للسن لمعته الطبيعية. — د. نور سهيل",img:"cases/polish-tools.jpg"},
- {id:"real-polish2",cat:"تلميع",title:"لمعة طبيعية بفرشاة التلميع",desc:"تلميع دقيق يعطي سطح السن نعومة ولمعة طبيعية ويحميه من التصبغات. — د. نور سهيل",img:"cases/polish-brush.jpg"}
+ {id:"real-smile",cat:"ابتسامة/تغليف",title:"إغلاق فراغات الابتسامة",desc:"قبل وبعد: فراغات واضحة بين الأسنان الأمامية أُغلقت لابتسامة متناسقة وطبيعية. — د. نور سهيل",before:"cases/smile-before.jpg?v=20261229c",after:"cases/smile-after.jpg?v=20261229c"},
+ {id:"real-veneer",cat:"ابتسامة/تغليف",title:"قشرة تجميلية لابتسامة متناسقة",desc:"من تحضير الأسنان إلى النتيجة النهائية: لون وشكل متناسقان مع الابتسامة الطبيعية. — د. نور سهيل",before:"cases/veneer-before.jpg?v=20261229c",after:"cases/veneer-after.jpg?v=20261229c"},
+ {id:"real-molar",cat:"حشوات تجميلية",title:"حشوة تجميلية لرحى متسوسة",desc:"تسوس عميق بالرحى عولج ورُمم بحشوة تجميلية بلون السن وبشكل تشريحي طبيعي. — د. نور سهيل",before:"cases/molar-before.jpg?v=20261229c",after:"cases/molar-after.jpg?v=20261229c"},
+ {id:"real-filling",cat:"حشوات تجميلية",title:"ترميم حشوات الأرحاء",desc:"قبل وبعد ترميم الأرحاء بحشوات تجميلية تناسق لون الأسنان الطبيعية. — د. نور سهيل",before:"cases/filling-before.jpg?v=20261229c",after:"cases/filling-after.jpg?v=20261229c"},
+ {id:"real-hidden",cat:"حشوات تجميلية",title:"تسوس خفي لا يبين بالعين",desc:"ثلاث مراحل: سطح يبين سليم، ثم التسوس الخفي بعد فتحه، ثم الترميم النهائي بالحشوة التجميلية. — د. نور سهيل",img:"cases/hidden-caries.jpg?v=20261229c"},
+ {id:"real-polish1",cat:"تلميع",title:"تلميع الأسنان بعد الترميم",desc:"مرحلة التلميع النهائية بأدوات ومعاجين خاصة حتى ترجع للسن لمعته الطبيعية. — د. نور سهيل",img:"cases/polish-tools.jpg?v=20261229c"},
+ {id:"real-polish2",cat:"تلميع",title:"لمعة طبيعية بفرشاة التلميع",desc:"تلميع دقيق يعطي سطح السن نعومة ولمعة طبيعية ويحميه من التصبغات. — د. نور سهيل",img:"cases/polish-brush.jpg?v=20261229c"}
 ];
 const NOOR={id:"doc-noor",name:"د. نور سهيل",specialty:"Certificate in Dental Treatment and Cosmetic Dentistry (معالجة وتجميل الأسنان)",exp:"حشوات تجميلية وتلميع وتصميم ابتسامة — من أعمالها المعروضة بمعرض قبل وبعد"};
 const BILASIM={id:"doc-bilasim",name:"د. محمد بلاسم",specialty:"Certificate in Dental Implantology (زراعة الأسنان)",exp:"زراعة الأسنان — متواجد بالعيادة من 4 عصرًا إلى 9 ليلًا"};
 const DEFAULTS={
- dataVersion:3,
+ dataVersion:4,
  settings:{
   name:"عيادة ليناي",
   tagline:"نخبة من أطباء الأسنان — زراعة، تقويم، تجميل وعلاج الأسنان",
@@ -278,7 +281,7 @@ function save(){try{localStorage.setItem("leni_dental_v1",JSON.stringify(DB))}ca
  DB.inventory=DB.inventory||JSON.parse(JSON.stringify(DEFAULTS.inventory));DB.staff=DB.staff||JSON.parse(JSON.stringify(DEFAULTS.staff));
  DB.chart=DB.chart||{};DB.profile=DB.profile||{name:"",phone:""};DB.treatment=DB.treatment||{plan:"",done:0,total:0};
  DB.account=DB.account||{total:0,paid:0};DB.loyalty=DB.loyalty||0;DB.reminders=DB.reminders||[];
- DB.dataVersion=3;save()})();
+ DB.dataVersion=4;save()})();
 const S=()=>DB.settings;
 function toothSVG(size,color){return `<svg width="${size}" height="${size}" viewBox="0 0 100 100"><path d="M30 14c7-5 14 1 20 1s13-6 20-1c9 6 8 20 4 32-3 10-5 24-11 24-7 0-6-16-13-16s-6 16-13 16c-6 0-8-14-11-24-4-12-5-26 4-32z" fill="${color||"#fff"}"/><path d="M38 38q12 10 24 0" stroke="#0a7a42" stroke-width="4" fill="none" stroke-linecap="round"/><circle cx="40" cy="31" r="3" fill="#17301f"/><circle cx="60" cy="31" r="3" fill="#0f2e2b"/></svg>`}
 function smileSVG(after){const teeth=after?["#ffffff","#ffffff","#ffffff","#ffffff","#ffffff","#ffffff"]:["#e7d08a","#d9bd6d","#e7d08a","#cdb163","#e7d08a","#d9bd6d"];
@@ -344,7 +347,7 @@ let viewStack=["home"], currentView="home", galleryCat="الكل", bookingDraft=
 const NAV=[["home","home","الرئيسية"],["services","tooth","الخدمات"],["gallery","split","قبل وبعد"],["mybookings","calendar","حجوزاتي"],["contact","pin","تواصل"]];
 function renderNav(){$("#bottomNav").innerHTML=NAV.map(n=>`<button class="${currentView===n[0]?"on":""}" onclick="show('${n[0]}')"><span class="ic">${icon(n[1],25)}</span>${n[2]}</button>`).join("")}
 function show(v,push=true){currentView=v;if(push&&viewStack[viewStack.length-1]!==v)viewStack.push(v);
- $("#clinicName").textContent=S().name;$("#clinicTag").textContent=S().tagline;$("#logoBox").innerHTML='<img src="logo.jpg" alt="شعار عيادة ليناي">';
+ $("#clinicName").textContent=S().name;$("#clinicTag").textContent=S().tagline;$("#logoBox").innerHTML='<img src="logo.jpg?v=20261229c" alt="شعار عيادة ليناي">';
  const views={home:vHome,services:vServices,gallery:vGallery,booking:vBooking,mybookings:vMyBookings,doctors:vDoctors,contact:vContact,profile:vProfile,offers:vOffers,faq:vFaq,reviews:vReviews,more:vMore};
  $("#app").innerHTML=(views[v]||vHome)();renderNav();window.scrollTo(0,0);bindBA();}
 window.__appBack=function(){if(viewStack.length>1){viewStack.pop();show(viewStack[viewStack.length-1],false);return true}return false};
@@ -360,7 +363,7 @@ function vHome(){const s=S();return `
  <section class="hero"><div style="flex:1"><h2>${esc(s.slogan)}</h2>
  <p>${icon("pin",17)} ${esc(s.city)}<br>${icon("clock",17)} العيادة مفتوحة من 4 عصرًا إلى 9 ليلًا — كل أيام الأسبوع عدا الاثنين<br>${icon("whatsapp",17)} الحجز بأي وقت على واتساب السكرتير</p>
  <button class="btn mt" onclick="startBooking()">${icon("calendar",20)} احجز موعدك الآن</button></div>
- <div class="art"><img class="logobig" src="logo.jpg" alt="شعار عيادة ليناي"></div></section>
+ <div class="art"><img class="logobig" src="logo.jpg?v=20261229c" alt="شعار عيادة ليناي"></div></section>
  <div class="quick">
   <button class="qbtn primary" onclick="startBooking()"><span class="ic">${icon("calendar",28)}</span>احجز موعد<small>اختر الخدمة والوقت</small></button>
   ${isPlaceholder(s.bookingPhone)?`<button class="qbtn" onclick="toast('رقم الحجوزات: 0775 544 5025')"><span class="ic">${icon("phone",27)}</span>اتصل بالحجوزات<small>${esc(s.bookingPhone)}</small></button>`:`<a class="qbtn" href="${telHref(s.bookingPhone)}"><span class="ic">${icon("phone",27)}</span>اتصل بالحجوزات<small>${esc(s.bookingPhone)}</small></a>`}
@@ -423,7 +426,7 @@ function vDoctors(){return `<div class="sec-title">${icon("doctor",24)} أطبا
  <p class="sec-sub">نخبة من أطباء الأسنان — الثقة وراحة المريض قبل كل شي.</p>${DB.doctors.map(docCard).join("")}`}
 function vContact(){const s=S();const maps=s.mapsUrl||"https://maps.app.goo.gl/dt5kNvZkfxfgHqf28?g_st=ac";
  return `<div class="sec-title">${icon("pin",24)} مكان العيادة والتواصل</div>
- <div class="card" style="text-align:center"><img class="logobig" src="logo.jpg" alt="شعار عيادة ليناي">
+ <div class="card" style="text-align:center"><img class="logobig" src="logo.jpg?v=20261229c" alt="شعار عيادة ليناي">
  <h3 style="margin-top:10px">${esc(s.name)}</h3><p class="small">${esc(s.tagline)}</p></div>
  <div class="mapart">${mapSVG()}</div>
  <div class="card">
@@ -590,9 +593,22 @@ function vMore(){const items=[["doctors","doctor","أطباؤنا"],["offers","g
  ["reviews","star","آراء المرضى"],["faq","help","أسئلة ونصائح"],["contact","pin","الموقع والتواصل"]];
  return `<div class="sec-title">${icon("menu",24)} المزيد</div><div class="grid2">
  ${items.map(i=>`<button class="qbtn" onclick="show('${i[0]}')"><span class="ic">${icon(i[1],27)}</span>${i[2]}</button>`).join("")}</div>
- <div class="card mt" style="text-align:center"><img class="logobig" src="logo.jpg" alt="شعار عيادة ليناي">
+ <div class="card mt" style="text-align:center"><img class="logobig" src="logo.jpg?v=20261229c" alt="شعار عيادة ليناي">
  <h3>${esc(S().name)}</h3><p class="small">${esc(S().tagline)}<br>${esc(S().slogan)}<br>📍 ${esc(S().city)}</p></div>`}
 show("home",false);
+</script>
+
+<script>
+(function(){var APP_VERSION="20261229c";
+function checkUpdate(){try{fetch("version.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.json():null}).then(function(j){
+ if(j&&j.version&&j.version!==APP_VERSION&&sessionStorage.getItem("leni_reloaded")!==j.version){
+  sessionStorage.setItem("leni_reloaded",j.version);
+  location.replace(location.pathname+"?v="+encodeURIComponent(j.version));}}).catch(function(){})}catch(e){}}
+checkUpdate();
+window.addEventListener("pageshow",function(e){if(e.persisted)checkUpdate()});
+document.addEventListener("visibilitychange",function(){if(!document.hidden)checkUpdate()});
+setInterval(checkUpdate,5*60*1000);
+})();
 </script>
 </body>
 </html>
